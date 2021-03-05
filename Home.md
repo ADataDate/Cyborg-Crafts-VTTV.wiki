@@ -50,6 +50,9 @@ VTTV is motivated by our interest in enabling users to craft tactile sensory exp
 ### VTTV
 The VTTV will use seven ERM coin cell vibration motors (Figure 1). The TDU will be interfaced with a controller and be encased in an easily sourceable, mouth-safe, substrate. The controller will programmatically control seven individual haptic motors using a Raspberry Pi 4, syntacts board, Texas Instruments’ DRV2605L haptic motor drivers, an LCD screen, and potentiometers. 
 
+![TDU](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/TDU.PNG)
+
+![Controller](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/controller.PNG)
 
 ### Motivating Scenarios
 Target users are makers, artists, and HCI researchers. To better illustrate this proposal’s motivation we present the following scenarios. For each scenario, the user found the VTTV through its open-source documentation; has crafted a VTTV; and has an understanding of how to control the VTTV system.
