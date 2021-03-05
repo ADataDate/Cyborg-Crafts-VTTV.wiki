@@ -66,7 +66,7 @@ We will produce one controller for the final submission. We have identified the 
 Commitment to Open Source Design
 Building an open-source, accessible system is central to the vision of Cyborg Crafts. In addition to the challenge requirements, we will release detailed instructions on sites like Instructables, Hackster, and Make:Projects. If accepted, Cyborg Crafts will also release our proposal as open-source for future engineers and makers who are looking for experimental TDU systems, or for students who are looking for examples of accepted student challenge proposals.
 
-References
+### References
 1. Resnick, M., Myers, B., Nakakoji, K., Shneiderman, B., Pausch, R., Selker, T., & Eisenberg, M. 2005. Design principles for tools to support creative thinking. In NSF Workshop Report on Creativity Support Tools. 25–35. 
 2. https://dictionary.cambridge.org/us/dictionary/english/crafting
 3. Lozano, C. A., Kaczmarek, K. A., & Santello, M. (2009). Electrotactile stimulation on the tongue: Intensity perception, discrimination, and cross-modality estimation. Somatosensory & motor research, 26(2), 50–63. https://doi.org/10.1080/08990220903158797
