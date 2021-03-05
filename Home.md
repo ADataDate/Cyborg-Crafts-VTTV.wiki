@@ -17,7 +17,7 @@ Cyborg Crafts is a collaboration between five researchers at the University of C
 *All authors contributed equally to this project 
 
 ***
-![Development Roadmap](https://ibb.co/WFQvg0d)
+![Development Roadmap](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Development%20Roadmap.png)
 ***
 
 
