@@ -17,6 +17,9 @@ Cyborg Crafts is a collaboration between five researchers at the University of C
 *All authors contributed equally to this project 
 
 ***
+![Development Roadmap](https://ibb.co/WFQvg0d)
+***
+
 
 
 Pitch (30 Words)
