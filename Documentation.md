@@ -434,16 +434,6 @@ Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.
 
 You now have your very own VTTV, enjoy sensory crafting!
 
-
-
-## Acknowledgements
-
-<!-- Describe your software components -->
-
-SIC chairs would like to thank Evan Pezent, Zane A. Zook and Marcia O'Malley from [MAHI Lab](http://mahilab.rice.edu) at Rice University for having distributed to them 2 [Syntacts](https://www.syntacts.org) kits for the [IROS 2020 Intro to Haptics for XR Tutorial](http://iros-haptics-tutorial.org/).
-SIC co-chair Christian Frisson would like to thank Edu Meneses and Johnty Wang from [IDMIL](http://idmil.org) at McGill University for their recommendations on Raspberry Pi hats for audio and sensors.
-
-
 ## References
 1. Resnick, M., Myers, B., Nakakoji, K., Shneiderman, B., Pausch, R., Selker, T., & Eisenberg, M. 2005. Design principles for tools to support creative thinking. In NSF Workshop Report on Creativity Support Tools. 25–35.
 2. https://dictionary.cambridge.org/us/dictionary/english/crafting
