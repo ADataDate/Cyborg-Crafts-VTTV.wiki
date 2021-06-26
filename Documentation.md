@@ -3,7 +3,7 @@
 - [Abstract](#abstract)
 - [Introduction](#introduction)
 - [Motivation](#motivation)
-  * [Documentation](#documentation)
+- [**Documentation** :sparkles:	](#documentation)
     + [Introduction](#introduction-1)
     + [What Do We Mean by “Craft Tactile Experiences”?](#sens)
     + [Contributing](#contributing)
@@ -24,8 +24,8 @@
     + [Step 8: Raspberry Pi Set Up and Software](#S8)
     + [Step 9: Make Your Controller Housing](#S9)
     + [Step 10: Embedding the TDU in Candy](#S10)
-    + [Step 11: How to connect the GUI](#S11)
-    + [Step 12: Done!](#S12)
+    + [Step 11: How to Connect the GUI](#S11)
+    + [Step 12: Done! :tada:](#S12)
 - [Acknowledgements](#acknowledgements)
 - [License](#license)
 
@@ -41,7 +41,9 @@ Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) is a seven-segment vibrotactile
 
 <!-- Explain your project: for now copy the 300-word description from your proposal -->
 
-The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tongue display unit (TDU) that augments visual and auditory experiences through haptic feedback. VTTV is designed to be low floor and wide walls [1], enabling those without embedded systems skills to fabricate a TDU, controller, and craft tactile experiences easily. Experienced engineers, researchers, makers, and artists can hack VTTV to be an actuator in their projects. Cyborg Crafts will design, fabricate, and implement a TDU that will extend the user’s perception through a vibrotactile display. The project will also produce a controller to program haptic patterns directly to the VTTV system. TDUs typically use electrotactile stimulation to display information to the user. These systems produce sensations by generating voltage pulses from electrodes to the user’s tongue. These commercial TDU systems are closed source, prohibitively expensive, and compromise haptic resolution for user comfort. Cyborg Crafts proposes an alternative to electrotactile TDUs, a novel system that uses ERM motors for actuation. Cyborg Craft’s goal is to enable anyone to fabricate their own TDU using easily accessible materials with affordable tools. The merit of this project will be to produce a replicable design with instructions on free-to-use online platforms such as Instructables. This will enable makers, students, artists, hackers, and researchers to fabricate and implement a TDU that will interface with projects as an output device. Through the Student Innovation Challenge, we will be able to present a new type of tongue display that uses vibrotactile outputs to the IEEE research community.
+The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tongue display unit (TDU) that augments visual and auditory experiences through haptic feedback. VTTV is designed to be low floor and wide walls, enabling those without embedded systems skills to fabricate a TDU, controller, and craft tactile experiences easily. Experienced engineers, researchers, makers, and artists can hack VTTV to be an actuator in their projects.
+
+TDUs typically use electrotactile stimulation to display information to the user. These systems produce sensations by generating voltage pulses from electrodes to the user’s tongue. These commercial TDU systems are closed source, prohibitively expensive, and compromise haptic resolution for user comfort. Cyborg Crafts proposes an alternative to electrotactile TDUs, a novel system that uses ERM motors for actuation. Cyborg Craft’s goal is to enable anyone to fabricate their own TDU using easily accessible materials with affordable tools. 
 
 ## Motivation
 VTTV is motivated by our interest in enabling users to craft tactile sensory experiences. Crafting tactile experiences has the potential to engage a wide range of users through an accessible interface and hackable TDU actuator. The tongue is an extremely sensitive and uniquely discrete area for open-source haptic output that has not been fully explored [3].
@@ -52,9 +54,9 @@ VTTV is motivated by our interest in enabling users to craft tactile sensory exp
 
 [![VTTV video](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png)](https://www.youtube.com/watch?v=72ZQ3ZKOt7g "VTTV video")
 
-![Man with VTTV in Mouth](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig1.jpeg)
-
 ![Vibrotactile tongue vision system, also known as VT-TV. A seven-segment vibration motor lollipop connected to a controller with seven pressure sensors. Three examples of the vibration motor lollipop encased in different shaped gummy candy.](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig2.jpeg)
+
+![Man with VTTV in Mouth](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig1.jpeg)
 
 *[Cyborg Crafts](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png) is a collaboration among five researchers at the University of Colorado, Boulder.
 
@@ -423,7 +425,7 @@ We haven't quite formed a system for encasing the TDU, but here's what we've had
 We've used gummy bears, chocolate chips, chocolate bars, and gummy candy powder mixes (Figure 2, 3, & 4) with much success. For the store-bought gummies & chocolate, all you need to do is carefully melt them in a microwave, pour them into the mold (make sure to leave space), then place the TDU into the mold until it's submerged (Figure 1). For the powder mixes, you follow the same process but pour the mixture into the mold before it hardens, and then place in the refrigerator.
 
 <a name="S11"></a>
-## Step 11: How to connect to the GUI
+## Step 11: How to Connect to the GUI
 Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.com/watch?v=kK3CzA-RoKw
 
 <a name="S12"></a>
@@ -431,6 +433,16 @@ Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig27.jpeg)
 
 You now have your very own VTTV, enjoy sensory crafting!
+
+
+
+## Acknowledgements
+
+<!-- Describe your software components -->
+
+SIC chairs would like to thank Evan Pezent, Zane A. Zook and Marcia O'Malley from [MAHI Lab](http://mahilab.rice.edu) at Rice University for having distributed to them 2 [Syntacts](https://www.syntacts.org) kits for the [IROS 2020 Intro to Haptics for XR Tutorial](http://iros-haptics-tutorial.org/).
+SIC co-chair Christian Frisson would like to thank Edu Meneses and Johnty Wang from [IDMIL](http://idmil.org) at McGill University for their recommendations on Raspberry Pi hats for audio and sensors.
+
 
 ## References
 1. Resnick, M., Myers, B., Nakakoji, K., Shneiderman, B., Pausch, R., Selker, T., & Eisenberg, M. 2005. Design principles for tools to support creative thinking. In NSF Workshop Report on Creativity Support Tools. 25–35.
