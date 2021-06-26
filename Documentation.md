@@ -1,5 +1,5 @@
-
 ## Contents
+
 - [Abstract](#abstract)
 - [Introduction](#introduction)
 - [Motivation](#motivation)
@@ -7,6 +7,7 @@
     + [Introduction](#introduction-1)
     + [What Do We Mean by “Craft Tactile Experiences”?](#sens)
     + [Contributing](#contributing)
+    + [Other Documentation Platforms](#docs)
     + [Materials](#materials)
       - [Hardware](#hardware)
       - [Software](#software)
@@ -63,7 +64,9 @@ This project was submitted, and accepted to, the [IEEE World Haptics Conference 
 
 Video voice-over was done by [Vincent Haney](https://www.tiktok.com/@johnmayerlover3000?).
 
-The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tongue display unit (TDU) that augments visual and auditory experiences through haptic feedback. VTTV is designed to be low floor and wide walls, enabling those without embedded systems skills to fabricate a TDU, controller, and craft tactile experiences easily. In addition, engineers, researchers, makers, and artists can hack VTTV to be an actuator in their projects.
+The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tongue display unit (TDU) that augments visual and auditory experiences through haptic feedback. VTTV is designed to be low floor and wide walls, enabling those without embedded systems skills to fabricate a TDU, controller, and craft tactile experiences easily. Experienced engineers, researchers, makers, and artists can hack VTTV to be an actuator in their projects. Cyborg Crafts will design, fabricate, and implement a TDU that will extend the user’s perception through a vibrotactile display. The project will also produce a controller to program haptic patterns directly to the VTTV system.
+
+TDUs typically use electrotactile stimulation to display information to the user. These systems produce sensations by generating voltage pulses from electrodes to the user’s tongue. Commercial TDU systems are closed source, prohibitively expensive, and compromise haptic resolution for user comfort. Cyborg Crafts proposes an alternative to electrotactile TDUs, a novel system that uses ERM motors for actuation. Cyborg Craft’s goal is to enable anyone to fabricate their own TDU using easily accessible materials with affordable off-the-shelf tools. The merit of this project is a replicable design with instructions on free-to-use online platforms such as Instructables. This will enable makers, students, artists, hackers, and researchers to fabricate and implement a TDU as an output device.
 
 <a name="sens"></a>
 ## What Do We Mean by “Craft Tactile Experiences”?
@@ -79,6 +82,16 @@ Pull requests are welcome. For major changes, please open an issue first
 to discuss what you would like to change.
 
 Please make sure to update as appropriate!
+
+<a name="docs"></a>
+## Other Documentation Platforms
+Support this project on the following documentation platforms:
+
+[Instructables](https://www.instructables.com/Cyborg-Crafts-Vibrotactile-Tongue-Vision-VTTV-Desi/)
+
+[Make:Projects](https://makeprojects.com/project/cyborg-crafts-vibrotactile-tongue-vision-vttv---seven-segment-vibrotactile-tongue-display)
+
+[Hackster](https://www.hackster.io/CyborgCrafts/cyborg-crafts-vibrotactile-tongue-vision-a98190)
 
 ---------------
 
@@ -127,6 +140,7 @@ ADS1015 Python package
 
 <a name="mats"></a>
 **Other Materials:**
+[Heat shrink](https://www.amazon.com/Ginsco-580-pcs-Assorted-Sleeving/dp/B01MFA3OFA/ref=sr_1_4?dchild=1&keywords=heat+shrink&qid=1624685739&sr=8-4) * $7
 
 [Soldering Iron](https://www.adafruit.com/product/3685) * $20
 
@@ -142,7 +156,7 @@ Hollow drinking/lolipop straws (plenty of options available) * $6
 
 [Silicone Mold](https://www.amazon.com/gp/product/B07N3WPHV9/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) (that fits in your mouth) * $14
 
-Total = $90
+Total = $97
 
 <a name="wire"></a>
 ## Hardware Wiring Diagram
