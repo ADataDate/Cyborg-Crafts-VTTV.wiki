@@ -1,4 +1,4 @@
-# *Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) - Design a Seven-Segment Vibrotactile Tongue Display to Augment Auditory and Visual Experiences 
+# *Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) - Design a Seven-Segment Vibrotactile Tongue Display to Augment Auditory and Visual Experiences
 
 [![VTTV video](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png)](https://www.youtube.com/watch?v=72ZQ3ZKOt7g "VTTV video")
 
@@ -6,7 +6,9 @@
 
 ![Vibrotactile tongue vision system, also known as VT-TV. A seven-segment vibration motor lollipop connected to a controller with seven pressure sensors. Three examples of the vibration motor lollipop encased in different shaped gummy candy.](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig2.jpeg)
 
-*[Cyborg Crafts](https://www.colorado.edu/atlas/cyborg-crafts-vibrotactile-tongue-vision) is a collaboration among five researchers at the University of Colorado, Boulder.
+*[Cyborg Crafts](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png) is a collaboration among five researchers at the University of Colorado, Boulder.
+
+## Introduction+
 
 This project was submitted, and accepted to, the [IEEE World Haptics Conference 2021 Student Innovation Challenge](https://2021.worldhaptics.org/sic/). Very big thank you to the organizers for supplying the hardware!
 
@@ -38,27 +40,31 @@ Please make sure to update as appropriate!
 
 **Hardware**:
 
-1 x Raspberry Pi 4
+1 x [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) * $35
 
-1 x 16 GB SD Card
+1 x [16 GB SD Card](https://www.amazon.com/PNY-microSDHC-Memory-2-Pack-P-SDU16GX2U185GW-GE/dp/B07TDN2G18/ref=sr_1_1?dchild=1&keywords=16gb+micro+sd+card&qid=1624680378&sr=8-1) * $7
 
-1 x Octo Raspberry Pi Sound Card
+1 x [Octo Raspberry Pi Sound Card](https://www.amazon.com/Octo-channel-sound-card-Raspberry/dp/B06Y3PZ6MF/ref=sr_1_4?dchild=1&keywords=Audio+Injector+Sound+Card+for+The+Raspberry+Pi+with+inbuilt+Microphone&qid=1624680521&s=electronics&sr=1-4) * $58
 
-1 x Syntacts Amplifier (TI-TPA211A1-Q1) - V3.1
+1 x [Syntacts Amplifier (TI-TPA211A1-Q1) - V3.1](https://www.syntacts.org/hardware/) * $?
 
-4 x RCA to 3mm Cable
+4 x [RCA to 3mm Cable](https://www.amazon.com/oldboytech-Nylon-Braided-Auxiliary-Smartphone-Echo-Dot/dp/B07HDYLFS2/ref=sr_1_4?dchild=1&keywords=3mm+to+rca+cable&qid=1624680665&sr=8-4) * $10
 
-2 x SparkFun QWIIC 12 Bit ADC - 4 Channel (ADS1015)
+2 x [SparkFun QWIIC 12 Bit ADC - 4 Channel](https://www.sparkfun.com/products/15334) (ADS1015) * $10.50
 
-7 x Force Sensitive Resistor 0.5”
+7 x [Force Sensitive Resistor 0.5”](https://www.sparkfun.com/products/9375) * $7
 
-7 x LRA Vibrotactile actuators
+7 x [8mm LRA Vibrotactile actuators](https://www.digikey.com/en/products/detail/jinlong-machinery-electronics-inc/G0825001D/10285885) * $3.17
 
-3 x QWIIC Cable - 200mm 30 AWG black silicone stranded-core wire
+3 x [QWIIC Cable - 200mm](https://www.sparkfun.com/products/14428) * $1.50
+
+[30 AWG black silicone stranded-core wire](https://www.adafruit.com/product/2051) * $10
+
+Total = $246.69 + Syntacts amplifier
 
 **Software**:
 
-If you are pulling the Cyborg Crafts repository or imaging an SD card with the image file we provided you are all set to start sensory crafting!
+If you are pulling the [Cyborg Crafts repository](https://github.com/ADataDate/Cyborg-Crafts-VTTV/wiki) or imaging an SD card with the image file we provided you are all set to start sensory crafting!
 
 Python 3/Pycharm
 
@@ -70,22 +76,24 @@ ADS1015 Python package
 
 **Other Materials:**
 
-Soldering Iron
+[Soldering Iron](https://www.adafruit.com/product/3685) * $20
 
-Food vacuum sealer
+[Food vacuum sealer](https://www.amazon.com/GERYON-Vacuum-Automatic-Machine-Starter/dp/B08DTS69FQ/ref=sr_1_6?dchild=1&keywords=vacuum+sealer&qid=1624681110&sr=8-6) * $20
 
-Vacuum sealer bags
+[Vacuum sealer bags](https://www.amazon.com/Wevac-Weston-Commercial-Puncture-Prevention/dp/B07TV5RNQL/ref=sr_1_8?crid=1ORKZCBVYQ1W3&dchild=1&keywords=vacuum+sealer+bags&qid=1624681155&sprefix=vacuum+sealer%2Caps%2C232&sr=8-8) * $16
 
-Hand-held bag sealer
+[Hand-held bag sealer](https://www.amazon.com/KARIDGE-Handheld-Airtight-Portable-Pressure/dp/B07SMFQJGW/ref=sr_1_10?dchild=1&keywords=handheld+bag+sealer&qid=1624681377&sr=8-10) * $9
 
-Drinking straw
+Hollow drinking/lolipop straws (plenty of options available) * $6
 
-Baking chocolate or Gummies (or any moldable food)
+[Baking chocolate](https://www.amazon.com/NESTLE-HOUSE-Semi-Sweet-Chocolate-Morsels/dp/B00932F6Y6/ref=sr_1_5_0g_fs?dchild=1&keywords=chocolate+chips&qid=1624681674&s=grocery&sr=1-5) or [Gummies](https://www.amazon.com/Haribo-Gummi-Candy-Goldbears-Pound/dp/B000EVOSE4/ref=sr_1_4?dchild=1&keywords=gummy+bears&qid=1624681711&rdc=1&s=grocery&sr=1-4) (or any moldable food) * $5
 
-Silicone Mold that fits in your mouth
+[Silicone Mold](https://www.amazon.com/gp/product/B07N3WPHV9/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) (that fits in your mouth) * $14
+
+Total = $90
 
 ## Hardware Wiring Diagram
-![Materials](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig5.png)
+![Hardware materials laid out on a white background](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig5.png)
 
 Reference the above diagram as you're wiring your VTTV together.
 
@@ -148,12 +156,12 @@ Silicone mold that fits in your mouth
 30 AWG black silicone stranded-core wire
 
 ## Step 4: Prepare Vibration Motors
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig10.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig11.jpeg" width ="400" />
 
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig10.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig11.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig12.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig13.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig14.jpeg)
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig12.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig13.jpeg" width ="400" />
+
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig14.jpeg" width ="400" />
+
 - Solder wire leads to each wire from the motor to extend them (Figure 1). (Note: be generous with the length so that you have enough cable to fit through the straw, connect to the controller and reach your mouth).
 
 - After extending all seven of your LRA vibration motors, they should all look like Figure 2.
@@ -177,11 +185,11 @@ Silicone mold that fits in your mouth
 
 ## Step 5: Vacuum & Seal the TDU
 
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig15.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig16.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig17.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig18.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig19.jpeg)
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig15.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig16.jpeg" width ="400" />
+
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig17.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig18.jpeg" width ="400" />
+
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig19.jpeg" width ="400" /> 
 
 - Arrange the motors so that they are in the correct orientation for a seven-segment display and place them into a vacuum seal bag. If you are having difficulties with keeping the motors in place, use the sticky back of the motors to arrange them while in the bag. At this step, the motors should look like Figure 1. The distance between each motor can vary depending on the user’s preference but we’ve found that around 1mm in distance to be sufficient (Figure 1).
 
@@ -214,54 +222,14 @@ Silicone mold that fits in your mouth
 
 ## Step 8: Raspberry Pi Set Up and Software (Taken Directly From the WHC2021SIC Getting Started Guide)
 
-This section will help you setup hardware and software components of your WHC 2021 SIC kit.
-
-### Unpack and assemble hardware
-
-This section will help you setup hardware components of your WHC 2021 SIC kit.
-
-#### Raspberry Pi 4
-
-![rpi4](images/rpi4.jpeg)
-
-Make sure to hold the bare RPI board from its edges to avoid touching components.
-One you receive the RPI and the SD card, please burn Raspberry Pi OS to the Micro SD card using the card reader. Imager is available here: https://www.raspberrypi.org/software/
-
-#### Audio Injector Octo soundcard hat
-
-![octo](images/octo.jpeg)
-
-Stack Audio Injector Octo soundcard hat on GPIO header of RPI.
-![rpi4](images/rpi4_octo.jpeg)
-
-Connect at least the Output RCA breakout to the Audio Injector Octo soundcard hat.
-
-#### Syntacts board and actuators
-
-![syntacs](images/syntacs.jpeg)
-
-Define ideal wiring length based on your project setup, particularly depending on constraints from  the locations of actuators and of the rest of your system (both colocated? wearable?).
-
-Solder actuators, wires and connectors. 
-
-Connect:
-- actuators to Syntacts board
-- audio cables from Syntacts board to Audio Injector Octo soundcard hat
-- Supply power to the board by either the battery case or the USB cable (just use red and black cable, probably better to plug into a USB3.0 port)
-
-![octo](images/rpi4_octo_qwiic_4.jpeg)
-
-#### SparkFun Qwiic hat, boards and sensors
-
-![qwiic](images/qwiic_example.jpeg)
-
-Remove the black header protection from the top of the Audio Injector Octo soundcard hat.
-
-Stack your [SparkFun Qwiic HAT](https://www.sparkfun.com/products/14459) on top of the Audio Injector Octo soundcard hat.
-
 ### Setup software configuration
 
-This section will help you setup software components of your WHC 2021 SIC kit.
+This section will help you setup software components of your WHC 2021 SIC kit. Reminder, the hardware/software kit is the following: 
+▪ 1 Syntacts board (an open-source 8-channel amplifier designed for driving vibrators from audio sources – https://www.syntacts.org) 
+▪ 8 LRA vibrotactile actuators
+▪ 1 multichannel soundcard 
+▪ 1 Raspberry Pi 4 
+▪ FSRs (https://www.sparkfun.com/products/9375).
 
 #### Raspberry Pi 4
 
@@ -365,10 +333,9 @@ Quick tip: want to know I2C address of your sensors? Here describes how to scan 
 This is where you get to be creative! Design your controller however you want! For the controller shown above we just found a metal box that was laying around and prettied it up with cardboard and buttons made out of googly eyes. Another member of our team glued her pressure sensors to a felt mat. Design it however will make you feel more creative.
 
 ## Step 10: Embedding the TDU in Candy
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig23.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig24.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig25.jpeg)
-![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig26.jpeg)
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig26.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig23.jpeg" width ="400" />
+
+<img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig25.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig24.jpeg" width ="400" />
 
 Cyborg Crafts has also experimented with encasing the tongue display unit in various types of chocolates and gummies with great success. While they do dampen some of the haptic feedback from the motors, they increase the crafting aspect by enabling users to share taste, as well as tactile, crafted experiences!
 
@@ -376,11 +343,12 @@ We haven't quite formed a system for encasing the TDU, but here's what we've had
 
 [Here are](https://www.amazon.com/gp/product/B07N3WPHV9/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) the molds that we've had the most successes with.
 
-We've used gummy bears, chocolate chips, chocolate bars, and gummy candy powder mixes (Figure 1, 2, & 3) with much success. For the store-bought gummies & chocolate, all you need to do is carefully melt them in a microwave, pour them into the mold (make sure to leave space), then place the TDU into the mold until it's submerged (Figure 4). For the powder mixes, you follow the same process but pour the mixture into the mold before it hardens, and then place in the refrigerator.
+We've used gummy bears, chocolate chips, chocolate bars, and gummy candy powder mixes (Figure 2, 3, & 4) with much success. For the store-bought gummies & chocolate, all you need to do is carefully melt them in a microwave, pour them into the mold (make sure to leave space), then place the TDU into the mold until it's submerged (Figure 1). For the powder mixes, you follow the same process but pour the mixture into the mold before it hardens, and then place in the refrigerator.
 
+## Step 11: How to connect to the GUI
+Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.com/watch?v=kK3CzA-RoKw
 
 ## Step 12: Done!
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig27.jpeg)
 
 You now have your very own VTTV, enjoy sensory crafting!
-
