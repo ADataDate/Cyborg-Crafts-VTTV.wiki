@@ -1,3 +1,52 @@
+
+## Contents
+- [Abstract](#abstract)
+- [Introduction](#introduction)
+- [Motivation](#motivation)
+  * [Documentation](#documentation)
+    + [Introduction](#introduction-1)
+    + [What Do We Mean by “Craft Tactile Experiences”?](#sens)
+    + [Contributing](#contributing)
+    + [Materials](#materials)
+      - [Hardware](#hardware)
+      - [Software](#software)
+      - [Syntacts](#syntacts)
+      - [Other Materals](#mats)
+    + [Hardware Wiring Diagram](#wire)
+    + [Step 1: Hardware Steup](#S1)
+    + [Step 2: Wire and Connect the Seven Pressure Sensors](#S2)
+    + [Step 3: Build your Tongue Display Unit (TDU)](#S3)
+      - [Step 4: Prepare Vibration Motors](#S4)
+      - [Step 5: Vacuum & Seal the TDU](#S5)
+      - [Step 6: Connect Vibration Motors to Syntacts Board](#S6)
+    + [Step 7: Connect Syntacts](#S7)
+    + [Step 8: Raspberry Pi Set Up and Software](#S8)
+    + [Step 9: Make Your Controller Housing](#S9)
+    + [Step 10: Embedding the TDU in Candy](#S10)
+    + [Step 11: How to connect the GUI](#S11)
+    + [Step 12: Done!](#S12)
+- [Acknowledgements](#acknowledgements)
+- [License](#license)
+
+<!-- tocstop -->
+
+## Abstract
+
+<!-- Summarize your project: for now copy the short pitch from your proposal -->
+
+Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) is a seven-segment vibrotactile tongue display that enables users to augment auditory and visual experiences through haptics.
+
+## Introduction
+
+<!-- Explain your project: for now copy the 300-word description from your proposal -->
+
+The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tongue display unit (TDU) that augments visual and auditory experiences through haptic feedback. VTTV is designed to be low floor and wide walls [1], enabling those without embedded systems skills to fabricate a TDU, controller, and craft tactile experiences easily. Experienced engineers, researchers, makers, and artists can hack VTTV to be an actuator in their projects. Cyborg Crafts will design, fabricate, and implement a TDU that will extend the user’s perception through a vibrotactile display. The project will also produce a controller to program haptic patterns directly to the VTTV system. TDUs typically use electrotactile stimulation to display information to the user. These systems produce sensations by generating voltage pulses from electrodes to the user’s tongue. These commercial TDU systems are closed source, prohibitively expensive, and compromise haptic resolution for user comfort. Cyborg Crafts proposes an alternative to electrotactile TDUs, a novel system that uses ERM motors for actuation. Cyborg Craft’s goal is to enable anyone to fabricate their own TDU using easily accessible materials with affordable tools. The merit of this project will be to produce a replicable design with instructions on free-to-use online platforms such as Instructables. This will enable makers, students, artists, hackers, and researchers to fabricate and implement a TDU that will interface with projects as an output device. Through the Student Innovation Challenge, we will be able to present a new type of tongue display that uses vibrotactile outputs to the IEEE research community.
+
+## Motivation
+VTTV is motivated by our interest in enabling users to craft tactile sensory experiences. Crafting tactile experiences has the potential to engage a wide range of users through an accessible interface and hackable TDU actuator. The tongue is an extremely sensitive and uniquely discrete area for open-source haptic output that has not been fully explored [3].
+
+### Documentation
+
 # *Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) - Design a Seven-Segment Vibrotactile Tongue Display to Augment Auditory and Visual Experiences
 
 [![VTTV video](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png)](https://www.youtube.com/watch?v=72ZQ3ZKOt7g "VTTV video")
@@ -18,6 +67,7 @@ The Vibrotactile Tongue Vision (VTTV) system is an open-source programmable tong
 
 TDUs typically use electrotactile stimulation to display information to the user. These systems produce sensations by generating voltage pulses from electrodes to the user’s tongue. Commercial TDU systems are closed source, prohibitively expensive, and compromise haptic resolution for user comfort. Cyborg Crafts proposes an alternative to electrotactile TDUs, a novel system that uses ERM motors for actuation. Cyborg Craft’s goal is to enable anyone to fabricate their own TDU using easily accessible materials with affordable off-the-shelf tools. The merit of this project is a replicable design with instructions on free-to-use online platforms such as Instructables. This will enable makers, students, artists, hackers, and researchers to fabricate and implement a TDU as an output device.
 
+<a name="sens"></a>
 ## What Do We Mean by “Craft Tactile Experiences”?
 
 ![Sensory crafting workflow. Experience, then, craft, then sense](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig3.png)
@@ -38,6 +88,7 @@ Please make sure to update as appropriate!
 
 ![Materials](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig4.jpeg)
 
+<a name="hardware"></a>
 **Hardware**:
 
 1 x [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) * $35
@@ -62,18 +113,21 @@ Please make sure to update as appropriate!
 
 Total = $246.69 + Syntacts amplifier
 
+<a name="software"></a>
 **Software**:
 
 If you are pulling the [Cyborg Crafts repository](https://github.com/ADataDate/Cyborg-Crafts-VTTV/wiki) or imaging an SD card with the image file we provided you are all set to start sensory crafting!
 
 Python 3/Pycharm
 
+<a name="syntacts"></a>
 **Syntacts**
 
 Octo Audio Injector Sound Card
 
 ADS1015 Python package
 
+<a name="mats"></a>
 **Other Materials:**
 
 [Soldering Iron](https://www.adafruit.com/product/3685) * $20
@@ -92,6 +146,7 @@ Hollow drinking/lolipop straws (plenty of options available) * $6
 
 Total = $90
 
+<a name="wire"></a>
 ## Hardware Wiring Diagram
 ![Hardware materials laid out on a white background](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig5.png)
 
@@ -99,6 +154,7 @@ Reference the above diagram as you're wiring your VTTV together.
 
 *Note that the Octo Sound Card is not shown in the image, only the output side RCA block. It is connected to the raspberry pi via the 40 pin connector. VTTV does not make use of the input side RCA block.
 
+<a name="S1"></a>
 ## Step 1: Hardware Setup
 ![VTTV Diagram](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig6.png)
 ![Bottom of soldered ADS1015](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig7.png)
@@ -117,6 +173,7 @@ Reference the above diagram as you're wiring your VTTV together.
 
 - When your VTTV hardware is connected, you can connect each motor to the output of the syntax board.
 
+<a name="S2"></a>
 ## Step 2: Wire and Connect the Seven Pressure Sensors
 
 ![Pressure sensor hookup](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig8.png)
@@ -131,6 +188,7 @@ Reference the above diagram as you're wiring your VTTV together.
 
 - Daisy chain the QWIIC ADC Breakouts
 
+<a name="S3"></a>
 ## Step 3: Build Your Tongue Display Unit (TDU)
 
 ![VTTV tongue display unit](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig9.jpeg)
@@ -155,6 +213,7 @@ Silicone mold that fits in your mouth
 
 30 AWG black silicone stranded-core wire
 
+<a name="S4"></a>
 ## Step 4: Prepare Vibration Motors
 <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig10.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig11.jpeg" width ="400" />
 
@@ -183,6 +242,7 @@ Silicone mold that fits in your mouth
          *
 
 
+<a name="S5"></a>
 ## Step 5: Vacuum & Seal the TDU
 
 <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig15.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig16.jpeg" width ="400" />
@@ -201,6 +261,7 @@ Silicone mold that fits in your mouth
 
 - Carefully cut around the non-sealed bag so that it looks like Figure 4 & 5.
 
+<a name="S6"></a>
 ## Step 6: Connect Vibration Motors to Syntacts Board
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig20.png)
 
@@ -208,6 +269,7 @@ Silicone mold that fits in your mouth
 
 - Connect each motor as shown in the Figure 1 diagram & the hardware wiring diagram.
 
+<a name="S7"></a>
 ## Step 7: Connect Syntacts
 
 - Connect a 5V/1A power supply to the Syntacts power terminal
@@ -220,6 +282,7 @@ Silicone mold that fits in your mouth
 
 - Connect 4 RCA to 3mm cables from the RCA breakout to the 3.5mm input terminals of the Syntacts board
 
+<a name="S8"></a>
 ## Step 8: Raspberry Pi Set Up and Software (Taken Directly From the WHC2021SIC Getting Started Guide)
 
 ### Setup software configuration
@@ -325,6 +388,7 @@ Depending on libraries you use, it might require you to upgrade pyhthon version 
 
 Quick tip: want to know I2C address of your sensors? Here describes how to scan and find I2C devices on the bus using `i2cdetect -y 1`: https://learn.sparkfun.com/tutorials/qwiic-hat-for-raspberry-pi-hookup-guide
 
+<a name="S9"></a>
 ## Step 9: Make Your Controller Housing
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig21.jpeg)
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig22.jpeg)
@@ -332,6 +396,7 @@ Quick tip: want to know I2C address of your sensors? Here describes how to scan 
 
 This is where you get to be creative! Design your controller however you want! For the controller shown above we just found a metal box that was laying around and prettied it up with cardboard and buttons made out of googly eyes. Another member of our team glued her pressure sensors to a felt mat. Design it however will make you feel more creative.
 
+<a name="S10"></a>
 ## Step 10: Embedding the TDU in Candy
 <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig26.jpeg" width ="400" /> <img src = "https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig23.jpeg" width ="400" />
 
@@ -345,10 +410,23 @@ We haven't quite formed a system for encasing the TDU, but here's what we've had
 
 We've used gummy bears, chocolate chips, chocolate bars, and gummy candy powder mixes (Figure 2, 3, & 4) with much success. For the store-bought gummies & chocolate, all you need to do is carefully melt them in a microwave, pour them into the mold (make sure to leave space), then place the TDU into the mold until it's submerged (Figure 1). For the powder mixes, you follow the same process but pour the mixture into the mold before it hardens, and then place in the refrigerator.
 
+<a name="S11"></a>
 ## Step 11: How to connect to the GUI
 Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.com/watch?v=kK3CzA-RoKw
 
+<a name="S12"></a>
 ## Step 12: Done!
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig27.jpeg)
 
 You now have your very own VTTV, enjoy sensory crafting!
+
+## References
+1. Resnick, M., Myers, B., Nakakoji, K., Shneiderman, B., Pausch, R., Selker, T., & Eisenberg, M. 2005. Design principles for tools to support creative thinking. In NSF Workshop Report on Creativity Support Tools. 25–35.
+2. https://dictionary.cambridge.org/us/dictionary/english/crafting
+3. Lozano, C. A., Kaczmarek, K. A., & Santello, M. (2009). Electrotactile stimulation on the tongue: Intensity perception, discrimination, and cross-modality estimation. Somatosensory & motor research, 26(2), 50–63. https://doi.org/10.1080/08990220903158797
+Kaye, J. J. (2004). Making Scents: aromatic output for HCI. interactions, 11(1), 48-61.
+
+
+## License
+
+This documentation is released under the terms of the Creative Commons Attribution Share Alike 4.0 International license (see [LICENSE.txt](LICENSE.txt)).
