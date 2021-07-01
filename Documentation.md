@@ -52,8 +52,6 @@ VTTV is motivated by our interest in enabling users to craft tactile sensory exp
 
 # *Cyborg Crafts: Vibrotactile Tongue Vision (VTTV) - Design a Seven-Segment Vibrotactile Tongue Display to Augment Auditory and Visual Experiences
 
-[![VTTV video](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png)](https://youtu.be/OLJ-cNghGf0 "VTTV video")
-
 ![Vibrotactile tongue vision system, also known as VT-TV. A seven-segment vibration motor lollipop connected to a controller with seven pressure sensors. Three examples of the vibration motor lollipop encased in different shaped gummy candy.](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig2.jpeg)
 
 ![Man with VTTV in Mouth](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/Fig1.jpeg)
@@ -87,7 +85,11 @@ Please make sure to update as appropriate!
 
 <a name="docs"></a>
 ## Other Documentation Platforms
-Support this project on the following documentation platforms:
+Support this project on the following platforms:
+
+[Cyborg Crafts' Github Wiki](https://github.com/ADataDate/Cyborg-Crafts-VTTV/wiki)
+
+[University of Colorado's Website](https://www.colorado.edu/atlas/cyborg-crafts-vibrotactile-tongue-vision)
 
 [Instructables](https://www.instructables.com/Cyborg-Crafts-Vibrotactile-Tongue-Vision-VTTV-Desi/)
 
@@ -142,6 +144,7 @@ ADS1015 Python package
 
 <a name="mats"></a>
 **Other Materials:**
+
 [Heat shrink](https://www.amazon.com/Ginsco-580-pcs-Assorted-Sleeving/dp/B01MFA3OFA/ref=sr_1_4?dchild=1&keywords=heat+shrink&qid=1624685739&sr=8-4) * $7
 
 [Soldering Iron](https://www.adafruit.com/product/3685) * $20
@@ -171,17 +174,17 @@ Reference the above diagram as you're wiring your VTTV together.
 <a name="S1"></a>
 ## Step 1: Hardware Setup
 ![VTTV Diagram](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig6.png)
-![Bottom of soldered ADS1015](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig7.png)
 
 - Insert the imaged SD card into the Raspberry Pi and connect a mouse, keyboard, monitor, and power supply.
 
 - Connect the Raspberry Pi 4 to the Octo Audio Injector Sound Card
 
-- Connect the Sparkfun QWIIC I2C Breakout on top of the Octo Audio Injector Sound Card as shown in the WHCSIC Guide
+- Connect the Sparkfun QWIIC I2C Breakout on top of the Octo Audio Injector Sound Card as shown in the [WHCSIC Guide](https://github.com/WHC2021SIC/WHC2021SIC-Guide/blob/main/GettingStarted.md).
 
-- Change the I2C Address of each ADC from the default address of 0x48 to 0x4B and 0x49 (Figure 2). Follow along with the tutorial for trace cutting and solder jumper settings.
+- Change the I2C Address of each ADC from the default address of 0x48 to 0x4B and 0x49 (figure below). [Follow along with the tutorial for trace cutting and solder jumper settings](https://learn.sparkfun.com/tutorials/qwiic-12-bit-adc-hookup-guide?_ga=2.175585383.457433735.1623946206-1050187089.1523466762).
+![Bottom of a soldered ADS1015](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig7.png)
 
-- Connect the RCA to 3.5mm cables from the Octo Sound Card OUTPUT RCA block to the Syntacts board. See the hardware diagram above for further details. Where you connect the cables matters.
+- Connect the RCA to 3.5mm cables from the Octo Sound Card OUTPUT RCA block to the Syntacts board. See the hardware diagram above (Figure 1) for further details. Where you connect the cables matters.
 
 - Connect a 5V power supply to the syntax board.
 
@@ -433,7 +436,6 @@ Watch this video to learn how to connect a VTTV to the GUI: https://www.youtube.
 ![](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/fig27.jpeg)
 
 You now have your very own VTTV, enjoy sensory crafting!
-
 
 ## License
 
