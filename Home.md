@@ -1,4 +1,6 @@
 # Cyborg Crafts: Vibrotactile Tongue Vision (VTTV)
+[![VTTV video](https://github.com/ADataDate/Cyborg-Crafts-VTTV/blob/main/images/ccplaybutton.png)](https://youtu.be/UD9IrikeVV8)
+
 
 ### Team
 **Cyborg Crafts** is a collaboration between five researchers at the University of Colorado, Boulder.
